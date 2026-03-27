@@ -5,7 +5,7 @@ import requests
 import json
 
 # ---------------------- 填入你的 DeepSeek API Key ----------------------
-DEEPSEEK_API_KEY = "sk-a0d8494071d34b35bc1e883ad9dcbb44"
+DEEPSEEK_API_KEY = "deepseekAPI"
 
 
 # ---------------------- 调用 DeepSeek 生成【数据结构】知识 ----------------------
